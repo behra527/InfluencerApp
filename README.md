@@ -1,8 +1,7 @@
-# 🎯 Influencer App (React Native + Expo)
+#  Influencer App (React Native + Expo)
 
-A two-sided **influencer marketplace mobile app** where **brands** can post campaigns and hire **creators** through bids, offers, and chat — all powered by **Expo (React Native)** with secure **Paystack payments**.
+A two-sided **influencer marketplace mobile app** where **brands** can post campaigns and hire **creators** through bids, offers, and chat  all powered by **Expo (React Native)** with secure **Paystack payments**.
 
----
 
 ## 🚀 Features
 
@@ -40,7 +39,6 @@ A two-sided **influencer marketplace mobile app** where **brands** can post camp
 - Clean, modern **light mode only**  
 - Based on Figma design provided by client  
 
----
 
 ## 🧩 Tech Stack
 - **Frontend:** React Native (Expo)
@@ -49,7 +47,7 @@ A two-sided **influencer marketplace mobile app** where **brands** can post camp
 - **Payments:** Paystack
 - **Secure Storage:** Expo Secure Store / AsyncStorage
 
----
+
 
 ## ⚙️ Setup Instructions
 
